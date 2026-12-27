@@ -46,14 +46,14 @@ brew install agent-manager
       <br>The Israeli tech meetups community I founded, with 1,000+ members. I built its site, which lists ~330 upcoming meetups, and an MCP server so AI agents can search them.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/YoanWai/runrack"><img src="assets/runrack.png" width="100%" alt="runrack showing busy and idle CI runners in a terminal"></a>
-      <br><b><a href="https://github.com/YoanWai/runrack">runrack</a></b>
-      <br>A live terminal board for self-hosted CI runners. See what is busy, the current step, recent results and host load. Written in Go.
+      <a href="https://github.com/YoanWai/stremio-mcp"><img src="assets/stremio-mcp.png" width="100%" alt="stremio-mcp, an MCP server for Stremio. Example request: Pause the TV and turn the volume down."></a>
+      <br><b><a href="https://github.com/YoanWai/stremio-mcp">stremio-mcp</a></b>
+      <br>An MCP server that gives AI agents 55 tools for Stremio, from search and library to playback on Android TV. Written in Python.
     </td>
   </tr>
 </table>
 
-- **[stremio-mcp](https://github.com/YoanWai/stremio-mcp)** gives AI agents 55 tools for Stremio, from search and library to playback on Android TV. Python.
+- **[runrack](https://github.com/YoanWai/runrack)** is a live terminal board for self-hosted CI runners, showing busy runners, the current step, recent results and host load. Go.
 - **[homelab-dashboard](https://github.com/YoanWai/homelab-dashboard)** shows live metrics and history for a home server in one Docker image. Python, Next.js, SQLite.
 - **[claude-code-statusline](https://github.com/YoanWai/claude-code-statusline)** adds context, rate limits, git and PR status to Claude Code. Python.
 
