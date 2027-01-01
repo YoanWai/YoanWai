@@ -35,7 +35,7 @@ GROUPS = [
         ("homelab-dashboard", "Python", "Live metrics for a home server."),
     ]),
     ("community", [
-        ("Hamitaperim", "Meetups", "Israeli tech meetups, 1,000+ members."),
+        ("Hamitaperim", "Meetups", "Israeli tech meetups, 1,300+ members."),
     ]),
 ]
 
@@ -126,14 +126,14 @@ def build(theme, fonts):
     prompt_y = 236
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" role="img" aria-labelledby="title">',
-        '<title id="title">Yoan Wainmann, full-stack engineer and team lead in Tel Aviv</title>',
+        '<title id="title">Yoan Wainmann, full-stack engineer and tech lead in Tel Aviv</title>',
         f"<style>{animation_css(row_offsets)}</style>",
         f'<rect x=".5" y=".5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="12" fill="{theme["background"]}" stroke="{theme["border"]}"/>',
         f'<path fill="{theme["panel"]}" d="M488 1h380a11 11 0 0 1 11 11v276a11 11 0 0 1-11 11H488z"/>',
         f'<path stroke="{theme["border"]}" d="M488.5 1v298"/>',
         outline(fonts["SemiBold"], name, 40, 104, 46, theme["text"]),
         f'<rect class="cur" x="{cursor_x:.1f}" y="68" width="22" height="40" rx="2" fill="{theme["accent"]}"/>',
-        outline(fonts["Regular"], "Full-stack engineer and team lead", 41, 146, 18, theme["text"]),
+        outline(fonts["Regular"], "Full-stack engineer and tech lead", 41, 146, 18, theme["text"]),
         outline(fonts["Regular"], "Tel Aviv", 41, 172, 18, theme["muted"]),
         f'<path fill="none" stroke="{theme["accent"]}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M42 {prompt_y - 11}l6 6-6 6"/>',
         f'<g class="sel"><rect x="{TREE_LEFT + 20}" y="{row_offsets[0] - 20}" width="{TREE_RIGHT - TREE_LEFT - 20}" height="29" rx="5" fill="{theme["selected"]}"/>'

@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Yoan Wainmann, full-stack engineer and team lead in Tel Aviv. Projects: agent-manager, stremio-mcp, runrack, homelab-dashboard and Hamitaperim.">
+  <img src="assets/banner-light.svg" width="100%" alt="Yoan Wainmann, full-stack engineer and tech lead in Tel Aviv. Projects: agent-manager, stremio-mcp, runrack, homelab-dashboard and Hamitaperim.">
 </picture>
 </p>
 
@@ -19,7 +19,7 @@ I've been coding since childhood, and I like owning a product from the first ide
 
 [LinkedIn](https://www.linkedin.com/in/yoan-wai/) · [X](https://x.com/yoanwaidev) · [yoan@agent-manager.dev](mailto:yoan@agent-manager.dev)
 
-# agent-manager · <!-- stars:wainmann/agent-manager -->~750<!-- /stars --> stars
+# agent-manager · <!-- stars:wainmann/agent-manager -->~800<!-- /stars --> stars
 
 <p>
   <a href="https://trendshift.io/repositories/89312"><img src="https://trendshift.io/api/badge/trendshift/repositories/89312/daily?language=Go" alt="Trendshift: number 3 Go repository of the day" width="250"></a>
@@ -43,7 +43,7 @@ brew install agent-manager
     <td width="50%" valign="top">
       <a href="https://hamitaperim.com"><img src="assets/hamitaperim.png" width="100%" alt="Hamitaperim, tech meetups in Israel"></a>
       <br><b><a href="https://hamitaperim.com">Hamitaperim</a></b>
-      <br>The Israeli tech meetups community I founded, with 1,000+ members. I built its site, which lists ~330 upcoming meetups, and an MCP server so AI agents can search them.
+      <br>The Israeli tech meetups community I founded, with 1,300+ members. I built its site, which lists ~400 upcoming meetups, and a public MCP server (~100K requests a month) so AI agents can search them.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/YoanWai/stremio-mcp"><img src="assets/stremio-mcp.png" width="100%" alt="stremio-mcp, an MCP server for Stremio. Example request: Pause the TV and turn the volume down."></a>
@@ -69,7 +69,7 @@ brew install agent-manager
 
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) (<!-- stars:CursorTouch/Windows-MCP -->~13K<!-- /stars --> stars)
 - [jira-cli](https://github.com/ankitpokhrel/jira-cli) (<!-- stars:ankitpokhrel/jira-cli -->~6K<!-- /stars --> stars)
-- [terminal-browser](https://github.com/zenbu-labs/terminal-browser) (<!-- stars:zenbu-labs/terminal-browser -->~5.5K<!-- /stars --> stars)
+- [terminal-browser](https://github.com/zenbu-labs/terminal-browser) (<!-- stars:zenbu-labs/terminal-browser -->~5.6K<!-- /stars --> stars)
 - [Agent Deck](https://github.com/asheshgoplani/agent-deck) (<!-- stars:asheshgoplani/agent-deck -->~1.5K<!-- /stars --> stars)
 
 I speak Hebrew, English, Spanish, Portuguese and Italian.
