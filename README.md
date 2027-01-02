@@ -19,7 +19,7 @@ I've been coding since childhood, and I like owning a product from the first ide
 
 [LinkedIn](https://www.linkedin.com/in/yoan-wai/) · [X](https://x.com/yoanwaidev) · [yoan@agent-manager.dev](mailto:yoan@agent-manager.dev)
 
-# agent-manager · <!-- stars:wainmann/agent-manager -->~800<!-- /stars --> stars
+# agent-manager · <!-- stars:wainmann/agent-manager -->~750<!-- /stars --> stars
 
 <p>
   <a href="https://trendshift.io/repositories/89312"><img src="https://trendshift.io/api/badge/trendshift/repositories/89312/daily?language=Go" alt="Trendshift: number 3 Go repository of the day" width="250"></a>
@@ -69,7 +69,7 @@ brew install agent-manager
 
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) (<!-- stars:CursorTouch/Windows-MCP -->~13K<!-- /stars --> stars)
 - [jira-cli](https://github.com/ankitpokhrel/jira-cli) (<!-- stars:ankitpokhrel/jira-cli -->~6K<!-- /stars --> stars)
-- [terminal-browser](https://github.com/zenbu-labs/terminal-browser) (<!-- stars:zenbu-labs/terminal-browser -->~5.6K<!-- /stars --> stars)
+- [terminal-browser](https://github.com/zenbu-labs/terminal-browser) (<!-- stars:zenbu-labs/terminal-browser -->~5.5K<!-- /stars --> stars)
 - [Agent Deck](https://github.com/asheshgoplani/agent-deck) (<!-- stars:asheshgoplani/agent-deck -->~1.5K<!-- /stars --> stars)
 
 I speak Hebrew, English, Spanish, Portuguese and Italian.
